@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hola, soy Alejandro Salazar
 
-<!--
-**AleBadjr/AleBadjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudiante de programación interesado en el desarrollo de software, bases de datos y tecnologías web.  
+Actualmente estoy aprendiendo nuevas herramientas para mejorar mis habilidades como desarrollador.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías que estoy aprendiendo
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git
+- GitHub
+- Bases de datos
+- SQL
+
+---
+
+## 📚 Conocimientos
+
+- Creación de páginas web con HTML
+- Uso de Git y GitHub para control de versiones
+- Trabajo colaborativo con ramas (branch)
+- Modelado de bases de datos
+- Programación básica con Arduino
+- Programación básica en Python
+
+---
+
+## 📂 Proyectos
+
+🔹 **Tutorial Git**  
+Pequeño tutorial explicando los comandos básicos de Git.
+
+🔹 **Examen HTML**  
+Página web creada como evaluación utilizando formularios, tablas y multimedia.
+
+---
+
+## 🎯 Objetivos
+
+- Mejorar mis habilidades en JavaScript
+- Aprender más sobre Python
+- Crear proyectos más completos
+- Aprender frameworks modernos
+
+---
+
+## 📫 Contacto
+
+🐙 GitHub: https://github.com/AleBadjr
