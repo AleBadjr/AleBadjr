@@ -1,11 +1,11 @@
-# 👋 Hola, soy Alejandro Salazar
+# Hola, soy Alejandro Salazar
 
 💻 Estudiante de programación interesado en el desarrollo de software, bases de datos y tecnologías web.  
 Actualmente estoy aprendiendo nuevas herramientas para mejorar mis habilidades como desarrollador.
 
 ---
 
-## 🚀 Tecnologías que estoy aprendiendo
+## Tecnologías que estoy aprendiendo
 
 - HTML
 - CSS
@@ -18,7 +18,7 @@ Actualmente estoy aprendiendo nuevas herramientas para mejorar mis habilidades c
 
 ---
 
-## 📚 Conocimientos
+## Conocimientos
 
 - Creación de páginas web con HTML
 - Uso de Git y GitHub para control de versiones
@@ -39,7 +39,7 @@ Página web creada como evaluación utilizando formularios, tablas y multimedia.
 
 ---
 
-## 🎯 Objetivos
+## Objetivos
 
 - Mejorar mis habilidades en JavaScript
 - Aprender más sobre Python
@@ -48,6 +48,6 @@ Página web creada como evaluación utilizando formularios, tablas y multimedia.
 
 ---
 
-## 📫 Contacto
+## Contacto
 
-🐙 GitHub: https://github.com/AleBadjr
+GitHub: https://github.com/AleBadjr
